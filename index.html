@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Добрые уроки русского языка | Репетитор Ольга Евгеньевна</title>
+    <style>
+        /* Общие стили и приятная зеленая гамма */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f2f7f4; /* Светло-зеленый нежный фон сайта */
+        }
+        header {
+            background-color: #2d5a27; /* Темно-зеленый строгий цвет */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 600;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: #b8e0b5; /* Салатовый цвет для ссылок */
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        /* Главный баннер */
+        .hero {
+            background: linear-gradient(rgba(45, 90, 39, 0.85), rgba(45, 90, 39, 0.85)), url('https://unsplash.com') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-family: Georgia, serif;
+        }
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 30px;
+            color: #e2f3e1;
+        }
+        .btn {
+            background-color: #81c784; /* Мягкий зеленый для кнопки */
+            color: #1b3a18;
+            padding: 14px 35px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .btn:hover {
+            background-color: #66bb6a;
+            color: white;
+        }
+
+        /* Контейнер для блоков */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(45,90,39,0.05);
+        }
+        h3 {
+            color: #2d5a27;
+            border-bottom: 3px solid #81c784;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 24px;
+        }
+
+        /* Специфика занятий (Оффлайн формат) */
+        .badge-offline {
+            background-color: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            color: #2e7d32;
+            padding: 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Услуги карточками */
+        .services {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            flex: 1;
+            min-width: 220px;
+            background: #f9fbf9;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid #2d5a27;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+        .card h4 {
+            margin-top: 0;
+            color: #2d5a27;
+            font-size: 18px;
+        }
+
+        /* Подвал сайта */
+        footer {
+            background-color: #1b3a18;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+        footer p {
+            margin: 0;
+        }
+        a.phone-link {
+            color: #2d5a27;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a.phone-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Добрые уроки русского языка</h1>
+        <nav>
+            <a href="#about">О преподавателе</a>
+            <a href="#features">Особенности</a>
+            <a href="#services">Услуги</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Ольга Евгеньевна | Репетитор по русскому языку</h2>
+        <p>Профессиональная помощь, доступное объяснение и индивидуальный подход</p>
+        <a href="tel:89198083517" class="btn">Позвонить и записаться</a>
+    </div>
+
+    <div class="container">
+        
+        <!-- Оффлайн плашка -->
+        <div class="badge-offline">
+            📍 Обратите внимание: занятия проводятся исключительно в ОФФЛАЙН формате!
+        </div>
+
+        <section id="about">
+            <h3>О преподавателе</h3>
+            <p>Здравствуйте! Меня зовут <strong>Тимошина Ольга Евгеньевна</strong>. Я помогаю ученикам подружиться с русским языком, перестать бояться контрольных и успешно сдавать экзамены без лишнего стресса.</p>
+            <ul>
+                <li><strong>Высшее филологическое образование.</strong> Глубокие академические знания предмета и методики преподавания.</li>
+                <li><strong>Стаж работы репетитором более 20 лет.</strong> Многолетний опыт позволяет мне быстро находить подход к любому ребенку.</li>
+                <li><strong>Успешный опыт подготовки к ВПР и ОГЭ.</strong> Мои ученики уверенно справляются с экзаменационными заданиями и показывают высокие результаты.</li>
+            </ul>
+        </section>
+
+        <section id="features">
+            <h3>Особенности обучения</h3>
+            <ul>
+                <li><strong>Индивидуальный подход:</strong> Программа выстраивается под индивидуальные пробелы и темп усвоения материала конкретного ученика.</li>
+                <li><strong>Доступный язык:</strong> Объясняю даже самые сложные и скучные правила «на пальцах», просто и понятно.</li>
+                <li><strong>Живое общение:</strong> Только оффлайн занятия для максимальной концентрации и контроля усвоения материала.</li>
+            </ul>
+        </section>
+
+        <section id="services">
+            <h3>Направления работы</h3>
+            <div class="services">
+                <div class="card">
+                    <h4>Повышение успеваемости</h4>
+                    <p>Устранение пробелов в школьной программе, разбор трудных тем и помощь с усвоением материала.</p>
+                </div>
+                <div class="card">
+                    <h4>Подготовка к ВПР и ОГЭ</h4>
+                    <p>Изучение структуры экзаменов, разбор всех блоков тестов и психологическая подготовка к сдаче.</p>
+                </div>
+                <div class="card">
+                    <h4>Развитие речи</h4>
+                    <p>Обогащение словарного запаса, обучение грамотному и красивому изложению своих мыслей на письме и устно.</p>
+                </div>
+                <div class="card">
+                    <h4>Исправление почерка</h4>
+                    <p>Коррекция графических навыков, формирование аккуратного, понятного и беглого письма.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h3>Адрес и контакты</h3>
+            <p>Запишитесь на первое занятие или задайте интересующие вопросы по телефону:</p>
+            <p>📞 <strong>Телефон для связи:</strong> <a href="tel:89198083517" class="phone-link">8 (919) 808-35-17</a></p>
+            <p>📍 <strong>Адрес проведения занятий:</strong> г. Самара, ул. Мечникова, д. 3, стр. 1</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Добрые уроки русского языка. Тимошина Ольга Евгеньевна. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
